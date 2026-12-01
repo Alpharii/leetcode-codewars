@@ -55,19 +55,17 @@
 
 
 function smallerNumbersThanCurrent(nums: number[]): number[] {
-    let sorted = [...nums].sort((a,b) =>a-b)
+    const sorted = [...nums].sort((a, b)=> a-b)
     const numMap = new Map()
-
-    for(let i=0; i<sorted.length; i++){
+    for (let i = 0; i < sorted.length; i++) {
         if(!numMap.has(sorted[i])) numMap.set(sorted[i], i)
     }
-
-    let result: number[] = []
-
+    let result = []
     for (let i = 0; i < nums.length; i++) {
-        result.push(numMap.get(nums[i]))        
+        result.push(numMap.get(nums[i]))
     }
     return result
-}
+};
+
 
 console.log(smallerNumbersThanCurrent([8,1,2,2,3]))
