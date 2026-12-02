@@ -1,1 +1,0 @@
-### Repository harian saya dalam mengerjakan codewars
