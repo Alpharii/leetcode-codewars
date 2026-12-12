@@ -1,5 +1,6 @@
 # Compiled binaries
 build/
+zz/
 *.o
 *.out
 *.exe
